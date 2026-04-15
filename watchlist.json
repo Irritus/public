@@ -1,0 +1,66 @@
+{
+  "watchlist": [
+    {
+      "internal": [
+        {
+          "role": "Manager",
+          "name": "Mattias Ganfeldt"
+        }
+      ]
+    },
+    {
+      "external": [
+        {
+          "role": "Product Manager at Microsoft, Microsoft Entra",
+          "name": "Merill Fernando",
+          "source": "https://merill.net/"
+        },
+        {
+          "role": "Microsoft Security",
+          "name": "Emilien Socchi",
+          "source": "https://www.emiliensocchi.io/"
+        },
+        {
+          "role": "Identity & Access Management",
+          "name": "Søren Granfeldt",
+          "source": "https://github.com/sorengranfeldt"
+        },
+        {
+          "role": "Identity & Access Management",
+          "name": "Darren Robinson",
+          "source": "https://blog.darrenjrobinson.com/"
+        },
+        {
+          "role": "Microsoft Security MVP",
+          "name": "Daniel Chronlund",
+          "source": "https://danielchronlund.com/"
+        },
+        {
+          "role": "World news",
+          "name": "Reuters",
+          "source": "https://www.reuters.com/"
+        },
+        {
+          "role": "IT News",
+          "name": "Voister",
+          "source": "https://www.voister.se/"
+        },
+        {
+          "role": "IT News Security",
+          "name": "CERT-SE",
+          "source": "https://www.cert.se/"
+        },
+        {
+          "role": "Microsoft Blog",
+          "name": "Microsoft Entra Blog",
+          "source": "https://techcommunity.microsoft.com/category/microsoft-entra/blog/microsoft-entra-blog"
+        },
+        {
+          "role": "Roadmap",
+          "name": "Microsoft Roadmap",
+          "source": "https://www.microsoft.com/sv-se/microsoft-365/roadmap?filters=%5B%22Microsoft+Entra%22%2C%22Microsoft+365%22%2C%22Worldwide+%28Standard+Multi-Tenant%29%22%5D"
+        }
+      ]
+    }
+  ]
+}
